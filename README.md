@@ -36,7 +36,7 @@ The application allows users to view support tickets, filter them by status, and
 ### Installation
 
 1. Clone the repository:
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/komalverma28419/Ticket-raising
    
 
 2. Navigate to the project directory:
